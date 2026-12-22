@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Analysis code: Toward Functional-Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder"
+type: software
+authors:
+  - family-names: "García Alanis"
+    given-names: "José C."
+    orcid: "https://orcid.org/0000-0003-3459-222X"
+  - family-names: "Alizadeh"
+    given-names: "Sarah"
+  - family-names: "Nili"
+    given-names: "Hamed"
+    orcid: "https://orcid.org/0000-0002-6629-7957"
+  - family-names: "Jamalabadi"
+    given-names: "Hamidreza"
+    orcid: "https://orcid.org/0000-0003-2485-2374"
+license: BSD-3-Clause
+repository-code: "https://github.com/JoseAlanis/tavns-frequency-selection"
+preferred-citation:
+  type: article
+  title: "Toward Functional-Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder: An fNIRS Study of the Default Mode Network"
+  authors:
+    - family-names: "Alizadeh"
+      given-names: "Sarah"
+    - family-names: "García Alanis"
+      given-names: "José C."
+  year: 2026
+  notes: "Citation details will be completed on publication."

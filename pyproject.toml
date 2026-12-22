@@ -1,0 +1,29 @@
+[project]
+name = "tavns-frequency-selection"
+version = "1.0.0"
+description = "Analysis code for: Toward Functional-Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder: An fNIRS Study of the Default Mode Network"
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "José C. García Alanis" },
+    { name = "Sarah Alizadeh" },
+    { name = "Hamed Nili" },
+    { name = "Hamidreza Jamalabadi" },
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mne>=1.11.0",
+    "mne-bids[full]>=0.18.0",
+    "mne-nirs",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pingouin>=0.7.0",
+    "python-docx>=1.2.0",
+    "pyvista>=0.49.0",
+    "scipy>=1.16.3",
+    "xlrd>=2.0.2",
+]
+
+[tool.uv.sources]
+mne-nirs = { git = "https://github.com/mne-tools/mne-nirs.git", rev = "main" }

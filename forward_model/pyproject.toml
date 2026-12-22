@@ -1,0 +1,8 @@
+# Separate environment for the Cedalion forward model (photon-transport sensitivity of the montage), kept apart from
+# the main project because Cedalion pins other numpy, scipy and pyvista versions.
+# Run with:  uv run --project forward_model python forward_model/<script>.py
+[project]
+name = "tavns-frequency-selection-forward-model"
+version = "1.0.0"
+requires-python = ">=3.11,<3.13"
+dependencies = ["cedalion @ git+https://github.com/ibs-lab/cedalion.git", "h5py", "pandas"]

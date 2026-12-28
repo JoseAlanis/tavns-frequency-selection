@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+
+# Participant data: never committed
+/data/
+
+# Derived from the fOLD toolbox: not redistributed (see inputs/README.md)
+/inputs/aal_channel_weights.csv
+
+# Regenerable outputs (MATLAB exports, statistics, figures, tables)
+/results/
+
+# Editor and OS artefacts
+.idea/
+.DS_Store
+*~
+*.swp
